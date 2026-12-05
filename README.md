@@ -54,6 +54,6 @@ Product management mentor on [ADPList](https://adplist.org/mentors/fury-oktria-p
 
 Happy to talk about fintech, Indonesian market data, and small teams that ship with AI agents.
 
-[LinkedIn](https://www.linkedin.com/in/furyoktria/) · [X](https://x.com/furyoktria) · [fury@temanbizz.digital](mailto:fury@temanbizz.digital)
+[LinkedIn](https://www.linkedin.com/in/furyoktria/) · [X](https://x.com/furyoktria) · [Kaggle](https://www.kaggle.com/furyoktria) · [fury@temanbizz.digital](mailto:fury@temanbizz.digital)
 
 <sub>Most of my work lives in private repositories, so the contribution graph below says more than the repo list.</sub>
